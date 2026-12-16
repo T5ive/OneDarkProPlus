@@ -9136,7 +9136,7 @@
 				<Background Type="CT_RAW" Source="FF282C34" />
 			</Color>
 			<Color Name="LayerFillDefault">
-				<Background Type="CT_RAW" Source="80FFFFFF" />
+				<Background Type="CT_RAW" Source="07FFFFFF" />
 			</Color>
 			<Color Name="ShadowFlyout">
 				<Background Type="CT_RAW" Source="24000000" />
