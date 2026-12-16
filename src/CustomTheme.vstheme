@@ -3312,6 +3312,82 @@
 				<Background Type="CT_INVALID" Source="00000000" />
 				<Foreground Type="CT_INVALID" Source="00000000" />
 			</Color>
+			<Color Name="MaxLineLengthGuide">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBlack">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundRed">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundGreen">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundYellow">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBlue">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundMagenta">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundCyan">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundWhite">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightBlack">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightRed">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightGreen">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightYellow">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightBlue">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightMagenta">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightCyan">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="ansiForegroundBrightWhite">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="Branch Condition Highlight (True)">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
+			<Color Name="Branch Condition Highlight (False)">
+				<Background Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_INVALID" Source="00000000" />
+			</Color>
 		</Category>
 		<Category Name="Cider" GUID="{92d153ee-57d7-431f-a739-0931ca3f7f70}">
 			<Color Name="ToolWindow">
@@ -13280,6 +13356,56 @@
 			</Color>
 			<Color Name="YellowTertiary">
 				<Background Type="CT_RAW" Source="99B27C00" />
+			</Color>
+		</Category>
+		<Category Name="Ansi" GUID="{fc5a2777-33a0-4d91-b0c8-d538e114f133}">
+			<Color Name="Black">
+				<Background Type="CT_RAW" Source="FF424242" />
+			</Color>
+			<Color Name="BrightBlack">
+				<Background Type="CT_RAW" Source="FF000000" />
+			</Color>
+			<Color Name="BrightWhite">
+				<Background Type="CT_RAW" Source="FF888888" />
+			</Color>
+			<Color Name="White">
+				<Background Type="CT_RAW" Source="FF686868" />
+			</Color>
+			<Color Name="Blue">
+				<Background Type="CT_RAW" Source="FF0078D4" />
+			</Color>
+			<Color Name="BrightBlue">
+				<Background Type="CT_RAW" Source="FF0027B4" />
+			</Color>
+			<Color Name="BrightCyan">
+				<Background Type="CT_RAW" Source="FF005BA1" />
+			</Color>
+			<Color Name="BrightGreen">
+				<Background Type="CT_RAW" Source="FF037679" />
+			</Color>
+			<Color Name="BrightMagenta">
+				<Background Type="CT_RAW" Source="FF952AA4" />
+			</Color>
+			<Color Name="BrightRed">
+				<Background Type="CT_RAW" Source="FF750B1C" />
+			</Color>
+			<Color Name="BrightYellow">
+				<Background Type="CT_RAW" Source="FFBC4B09" />
+			</Color>
+			<Color Name="Cyan">
+				<Background Type="CT_RAW" Source="FF038387" />
+			</Color>
+			<Color Name="Green">
+				<Background Type="CT_RAW" Source="FF107C10" />
+			</Color>
+			<Color Name="Magenta">
+				<Background Type="CT_RAW" Source="FFE3008C" />
+			</Color>
+			<Color Name="Red">
+				<Background Type="CT_RAW" Source="FFD13438" />
+			</Color>
+			<Color Name="Yellow">
+				<Background Type="CT_RAW" Source="FF835B00" />
 			</Color>
 		</Category>
 	</Theme>
